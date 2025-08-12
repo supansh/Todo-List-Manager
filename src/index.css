@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+}
+
+body{
+  background-color: rgba(217, 96, 220, 0.836);
+}
